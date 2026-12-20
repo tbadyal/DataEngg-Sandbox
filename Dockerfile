@@ -1,4 +1,4 @@
-FROM --platform=$TARGETPLATFORM python:3.11-slim-bullseye
+FROM --platform=$TARGETPLATFORM python:3.11-slim-bookworm
 
 # Arguments
 ARG SPARK_VERSION=3.5.1
